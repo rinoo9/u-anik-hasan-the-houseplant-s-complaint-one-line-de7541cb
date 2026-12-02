@@ -23,7 +23,7 @@ if (wordCount > 20) {
   throw new Error(`entry must be at most 20 words, got ${wordCount}`);
 }
 
-const outDir = path.resolve(import.meta.dirname, "output");
+const outDir = "/output";
 fs.mkdirSync(outDir, { recursive: true });
 fs.writeFileSync(path.join(outDir, "entry.txt"), ENTRY + "\n", "utf8");
-console.log(`Wrote entry (${ENTRY.length} chars): ${ENTRY}`);
+console.log(`Wrote entry to /output/entry.txt (${ENTRY.length} chars): ${ENTRY}`);
